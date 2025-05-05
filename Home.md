@@ -8,7 +8,7 @@ Welcome to the hidden_village_v0.6 wiki, a collection of information about The h
 * [Creating new users in Firebase (No Longer Allows Gameplay)](https://github.com/JThoe26/hidden_village_v0.4/wiki/Creating-new-users)
 * [Exporting Data](https://github.com/JThoe26/hidden_village_v0.4/wiki/Exporting-Data) (outdated as of v0.6)
 * [Settings up S3 storage for videos](https://github.com/zwinterfeldt/hidden_village_v0.7/wiki/Setting-up-S3-storage-for-videos)
-* [Firebase CORS setup](https://youtu.be/dQw4w9WgXcQ?si=3Gh5VUROGaXeNCLM)
+* [Firebase CORS setup](FILL THIS IN)
 ## Previous Versions
 * THV: no github available
 * THV-O v0.1: no github available 
