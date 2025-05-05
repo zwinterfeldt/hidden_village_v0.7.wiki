@@ -7,6 +7,7 @@ Welcome to the hidden_village_v0.6 wiki, a collection of information about The h
 * [Creating a new Player via Admin Module](https://github.com/T0rt13/hidden_village_v0.5/wiki/Creating-a-New-Player)
 * [Creating new users in Firebase (No Longer Allows Gameplay)](https://github.com/JThoe26/hidden_village_v0.4/wiki/Creating-new-users)
 * [Exporting Data](https://github.com/JThoe26/hidden_village_v0.4/wiki/Exporting-Data) (outdated as of v0.6)
+* [Settings up S3 storage for videos](https://github.com/zwinterfeldt/hidden_village_v0.7/wiki/Setting-up-S3-storage-for-videos)
 ## Previous Versions
 * THV: no github available
 * THV-O v0.1: no github available 
